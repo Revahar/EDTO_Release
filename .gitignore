@@ -1,0 +1,5 @@
+# Release packages are attached to GitHub Releases.
+/EDTO-Setup-*-x64.exe
+/EDTO-Portable-*-x64.zip
+/edto-update.json
+*.pem
