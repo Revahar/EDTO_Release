@@ -1,0 +1,76 @@
+EDTO — Licence de distribution binaire / Binary Distribution License (EDTO-BDL)
+Version 1.0 — Décembre / December 2026
+Copyright © 2026 Revahar. Tous droits réservés / All rights reserved.
+Distribution officielle / Official distribution: https://github.com/Revahar/EDTO_Release
+
+VERSION FRANÇAISE
+
+1. Champ d'application
+La présente licence s'applique aux éléments propriétaires d'Elite Dangerous Tools & Overlays (EDTO), distribués sous forme exécutable ou sous forme de paquet installable ou portable, avec leurs ressources et leur documentation associées. Revahar est le titulaire des droits sur ses éléments originaux. Les éléments de tiers restent régis par leurs propres licences. Le code de développement d'EDTO est conservé séparément et aucun accès à celui-ci n'est conféré par cette licence.
+
+2. Droits accordés
+Revahar accorde à toute personne ayant obtenu une copie licite d'EDTO un droit gratuit, mondial, non exclusif d'installer et d'utiliser cette copie, pour son usage personnel ou professionnel, sans limitation du nombre de ses appareils. L'utilisateur peut conserver les copies nécessaires à son usage licite et à sa sauvegarde. Il peut publier des critiques, des guides et des captures de son utilisation, sous réserve des droits de tiers, et partager les liens de téléchargement officiels. Les dons sont facultatifs et n'achètent aucun droit supplémentaire.
+
+3. Distribution et protection des droits
+Sauf autorisation écrite de Revahar ou droit prévu par la loi applicable ou une licence de tiers, l'utilisateur ne peut pas :
+- redistribuer, héberger publiquement, vendre, revendre ou louer les binaires propriétaires d'EDTO, leur installateur ou des versions modifiées, y compris au sein d'un autre produit ou service ;
+- modifier ou adapter les éléments propriétaires pour créer ou distribuer une version dérivée, ni incorporer ces éléments dans un produit distribué ;
+- procéder à l'ingénierie inverse, à la décompilation ou au désassemblage des parties propriétaires, sous réserve des exceptions prévues à l'article 4 ;
+- enlever ou falsifier les mentions de propriété, de licence ou d'attribution ;
+- présenter une copie, un service, une modification ou une communication comme une publication officielle d'EDTO sans autorisation, ou exploiter l'identité visuelle du projet de manière à induire en erreur.
+
+L'utilisation gratuite dans un cadre professionnel et les ressources d'entraide sont autorisées. Les droits conférés par les conditions de GitHub concernant les documents publics de ce dépôt sont préservés.
+
+4. Droits impératifs
+Les restrictions s'appliquent uniquement dans la mesure permise par la loi. Cette licence ne limite pas les droits impératifs de l'utilisateur, notamment les actes autorisés par l'article L. 122-6-1 du Code de la propriété intellectuelle en France, dont la sauvegarde nécessaire, l'observation du fonctionnement et l'interopérabilité aux conditions légales. Elle ne limite pas les droits impératifs de correction, de reproduction ou d'utilisation, ni les droits reconnus dans le pays de résidence de l'utilisateur.
+
+5. Composants et données de tiers
+Les bibliothèques, moteurs, modèles vocaux, polices, données et ressources de tiers sont soumis à leurs propres conditions. La licence EDTO ne restreint ni leurs droits de copie, modification ou redistribution ni les autres droits accordés par leurs licences. En cas de conflit, la licence du composant prévaut pour ce composant. Les mentions et éventuelles offres ou sources requises sont fournies selon les obligations applicables à la distribution concernée.
+
+6. Indépendance et utilisation
+EDTO est un projet communautaire indépendant, sans affiliation ni approbation de Frontier Developments. Elite Dangerous et ses éléments protégés appartiennent à leurs titulaires. L'utilisateur est responsable du respect des conditions du jeu et des services externes qu'il choisit d'utiliser. Les informations et aides fournies peuvent être incomplètes ou erronées. L'utilisateur garde le contrôle de ses décisions dans le jeu.
+
+7. Évolutions, garanties et responsabilité
+EDTO peut évoluer. La disponibilité des versions, fonctionnalités ou services externes peut varier. Il est recommandé de conserver une sauvegarde et de vérifier les informations avant utilisation. Dans la mesure autorisée par la loi, le logiciel est fourni en l'état, sans garantie contractuelle supplémentaire de fonctionnement ininterrompu, de précision ou d'adéquation à un besoin particulier. La responsabilité ne peut être écartée ou limitée dans les cas où la loi l'interdit, notamment au titre des garanties légales applicables, de la faute lourde ou intentionnelle, ou des atteintes aux personnes. Aucun droit impératif du consommateur n'est écarté.
+
+8. Durée et fin
+Le droit d'utiliser la copie licitement obtenue dure tant que les conditions de cette licence sont respectées. En cas de violation substantielle, Revahar peut mettre fin aux droits contractuels accordés, après notification et délai raisonnable de régularisation lorsque la loi ou les circonstances le permettent. L'utilisateur doit alors cesser l'utilisation des éléments propriétaires concernés. Cette clause n'affecte pas les droits impératifs ni les licences de tiers. Une nouvelle licence peut être proposée pour les versions futures sans modifier rétroactivement les droits accordés sur une version antérieure.
+
+9. Loi et contact
+Le droit français s'applique, sous réserve des règles impératives applicables dans le pays de résidence de l'utilisateur et des règles de compétence protectrices des consommateurs. Pour toute question de licence ou autorisation particulière, contacter Revahar via https://github.com/Revahar/EDTO_Release. Ne pas publier de données privées dans les tickets. En cas de divergence, le texte français prévaut dans la mesure permise par la loi.
+
+ENGLISH VERSION
+
+1. Scope
+This license covers the proprietary components of Elite Dangerous Tools & Overlays (EDTO) supplied as executables, installers or portable packages, including their associated resources and documentation. Revahar retains rights in his original work. Third-party components remain subject to their own licenses. EDTO's development source is maintained separately, and this license grants no access to it.
+
+2. Grant
+Revahar grants anyone who lawfully obtains EDTO a free, worldwide, non-exclusive right to install and use that copy for personal or professional purposes on any number of their devices. Users may retain copies necessary for lawful use and backup. They may publish reviews, tutorials and screenshots of their use, subject to third-party rights, and share official download links. Donations are voluntary and grant no additional rights.
+
+3. Distribution and protection of rights
+Unless authorized in writing by Revahar, applicable law or a third-party license, users may not:
+- redistribute, publicly host, sell, resell or rent EDTO's proprietary binaries, installer or modified versions, including within another product or service;
+- alter or adapt proprietary components to create or distribute a derivative version, or incorporate them into a distributed product;
+- reverse engineer, decompile or disassemble proprietary components, subject to section 4;
+- remove or falsify ownership, license or attribution notices;
+- misrepresent any copy, service, modification or communication as an official EDTO publication, or use project branding in a misleading manner.
+
+Free professional use and community help resources are permitted. Rights granted under GitHub's terms for public documents in this repository remain unaffected.
+
+4. Mandatory rights
+Restrictions apply only to the extent permitted by law. This license does not restrict mandatory user rights, including acts permitted under Article L. 122-6-1 of the French Intellectual Property Code, such as necessary backups, observation of operation and interoperability under statutory conditions. It does not restrict mandatory rights to correct, reproduce or use software, or mandatory rights in the user's country of residence.
+
+5. Third-party components and data
+Third-party libraries, engines, voice models, fonts, data and resources have their own terms. EDTO's license does not restrict their copying, modification or redistribution rights or other rights granted by their licenses. In case of conflict, the component's license governs that component. Applicable notices and any required offers or source materials are supplied according to the obligations of the relevant distribution.
+
+6. Independence and use
+EDTO is an independent community project, unaffiliated with and not endorsed by Frontier Developments. Elite Dangerous and its protected elements belong to their respective rights holders. Users are responsible for observing game and external service terms. Information and assistance may be incomplete or inaccurate. Users remain in control of their in-game decisions.
+
+7. Changes, warranties and liability
+EDTO may evolve. Availability of versions, features or external services may change. Users should retain backups and verify information before use. To the extent allowed by law, the software is supplied as is, without additional contractual warranties of uninterrupted operation, accuracy or fitness for a particular purpose. Liability is not excluded or limited where prohibited by law, including applicable statutory guarantees, gross negligence or intentional misconduct, or personal injury. Mandatory consumer rights remain unaffected.
+
+8. Duration and termination
+The right to use a lawfully obtained copy lasts while this license is complied with. Following a material breach, Revahar may terminate the contractual rights granted here after notice and a reasonable opportunity to remedy where law or circumstances permit. The user must then cease using the relevant proprietary components. Mandatory rights and third-party licenses remain unaffected. Future versions may have a new license without retroactively changing rights granted for an earlier version.
+
+9. Law and contact
+French law applies subject to mandatory rules in the user's country of residence and consumer-protective jurisdiction rules. For license questions or special permission, contact Revahar through https://github.com/Revahar/EDTO_Release. Do not post private information in public tickets. In case of discrepancy, the French text prevails to the extent permitted by law.
