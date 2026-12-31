@@ -17,3 +17,4 @@ La première publication visée est la **0.2.0**. La validation sous Windows et 
 | 0.10.0 | Bilans de session et consolidation |
 | 1.0.0 | Version stable après validation générale |
 
+[Consulter l’historique des versions](CHANGELOG.md)

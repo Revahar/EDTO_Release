@@ -17,3 +17,4 @@ The first planned public release is **0.2.0**, following Windows validation and 
 | 0.10.0 | Session summaries and consolidation |
 | 1.0.0 | Stable release after overall validation |
 
+[Release history](CHANGELOG.en.md)
